@@ -1,5 +1,5 @@
 #!name=去广告 · 完整版
-#!desc=规则拦截 + 开屏接口 reject + JSON 广告清洗。需开启 HTTPS 解密并安装证书。规则 2322 条 / MITM 18 域。
+#!desc=规则拦截 + 开屏接口 reject + JSON 广告清洗。需开启 HTTPS 解密并安装证书。规则 2324 条 / MITM 18 域。
 #!author=seagull
 #!category=Adblock
 
@@ -368,6 +368,7 @@ DOMAIN-SUFFIX,ad.primopdf.com,REJECT
 DOMAIN-SUFFIX,ad.profiwin.de,REJECT
 DOMAIN-SUFFIX,ad.prv.pl,REJECT
 DOMAIN-SUFFIX,ad.publicidees.com,REJECT
+DOMAIN-SUFFIX,ad.pupsik.ru,REJECT
 DOMAIN-SUFFIX,ad.qanda.ai,REJECT
 DOMAIN-SUFFIX,ad.qingting.fm,REJECT
 DOMAIN-SUFFIX,ad.qiushibaike.com,REJECT
@@ -804,6 +805,7 @@ DOMAIN-SUFFIX,ads.fakulteti.mk,REJECT
 DOMAIN-SUFFIX,ads.fashionel.mk,REJECT
 DOMAIN-SUFFIX,ads.fastcomgroup.it,REJECT
 DOMAIN-SUFFIX,ads.fatvine.com,REJECT
+DOMAIN-SUFFIX,ads.faxo.com,REJECT
 DOMAIN-SUFFIX,ads.fema-bg.com,REJECT
 DOMAIN-SUFFIX,ads.femmefab.nl,REJECT
 DOMAIN-SUFFIX,ads.femmexpat.net,REJECT
