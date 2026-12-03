@@ -1,5 +1,5 @@
 #!name=去广告 · 完整版 + 外链域名集
-#!desc=完整版 + DOMAIN-SET 外链，规则随小火箭「自动更新」刷新，无需重导模块。已内置 15 条护栏（推送/登录/证书域放行），避免外链误伤。规则 2325 条 + 外链 1 个 / MITM 18 域。
+#!desc=完整版 + DOMAIN-SET 外链，规则随小火箭「自动更新」刷新，无需重导模块。已内置 15 条护栏（推送/登录/证书域放行），避免外链误伤。规则 2326 条 + 外链 1 个 / MITM 18 域。
 #!author=seagull
 #!category=Adblock
 
@@ -2290,6 +2290,7 @@ DOMAIN-SUFFIX,tracker.edupia.vn,REJECT
 DOMAIN-SUFFIX,tracker.fado.vn,REJECT
 DOMAIN-SUFFIX,tracker.gitee.com,REJECT
 DOMAIN-SUFFIX,tracker.icerocket.com,REJECT
+DOMAIN-SUFFIX,tracker.metricool.com,REJECT
 DOMAIN-SUFFIX,tracker.myth.dev,REJECT
 DOMAIN-SUFFIX,tracker.oval.id,REJECT
 DOMAIN-SUFFIX,tracker.pracuj.pl,REJECT

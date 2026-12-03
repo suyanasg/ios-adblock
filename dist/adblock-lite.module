@@ -1,5 +1,5 @@
 #!name=去广告 · 纯规则版
-#!desc=只做域名层拦截，无 MITM、无需证书、不碰 App 数据。共 2325 条规则。
+#!desc=只做域名层拦截，无 MITM、无需证书、不碰 App 数据。共 2326 条规则。
 #!author=seagull
 #!category=Adblock
 
@@ -2273,6 +2273,7 @@ DOMAIN-SUFFIX,tracker.edupia.vn,REJECT
 DOMAIN-SUFFIX,tracker.fado.vn,REJECT
 DOMAIN-SUFFIX,tracker.gitee.com,REJECT
 DOMAIN-SUFFIX,tracker.icerocket.com,REJECT
+DOMAIN-SUFFIX,tracker.metricool.com,REJECT
 DOMAIN-SUFFIX,tracker.myth.dev,REJECT
 DOMAIN-SUFFIX,tracker.oval.id,REJECT
 DOMAIN-SUFFIX,tracker.pracuj.pl,REJECT

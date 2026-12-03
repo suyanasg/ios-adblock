@@ -1,5 +1,5 @@
 #!name=去广告 · 完整版
-#!desc=规则拦截 + 开屏接口 reject + JSON 广告清洗。需开启 HTTPS 解密并安装证书。规则 2325 条 / MITM 18 域。
+#!desc=规则拦截 + 开屏接口 reject + JSON 广告清洗。需开启 HTTPS 解密并安装证书。规则 2326 条 / MITM 18 域。
 #!author=seagull
 #!category=Adblock
 
@@ -2273,6 +2273,7 @@ DOMAIN-SUFFIX,tracker.edupia.vn,REJECT
 DOMAIN-SUFFIX,tracker.fado.vn,REJECT
 DOMAIN-SUFFIX,tracker.gitee.com,REJECT
 DOMAIN-SUFFIX,tracker.icerocket.com,REJECT
+DOMAIN-SUFFIX,tracker.metricool.com,REJECT
 DOMAIN-SUFFIX,tracker.myth.dev,REJECT
 DOMAIN-SUFFIX,tracker.oval.id,REJECT
 DOMAIN-SUFFIX,tracker.pracuj.pl,REJECT
