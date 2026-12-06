@@ -1,5 +1,5 @@
 # adblock.list — Shadowrocket / Surge RULE-SET
-# 条数: 2326
+# 条数: 2327
 DOMAIN-SUFFIX,360yield.com
 DOMAIN-SUFFIX,a-ads.com
 DOMAIN-SUFFIX,aa-metrics.beauty.hotpepper.jp
@@ -1951,6 +1951,7 @@ DOMAIN-SUFFIX,stats.axgv.dev
 DOMAIN-SUFFIX,stats.baarp.site
 DOMAIN-SUFFIX,stats.badcode.be
 DOMAIN-SUFFIX,stats.becu.org
+DOMAIN-SUFFIX,stats.bingr.one
 DOMAIN-SUFFIX,stats.bizweb.vn
 DOMAIN-SUFFIX,stats.blogg.se
 DOMAIN-SUFFIX,stats.blogger.com

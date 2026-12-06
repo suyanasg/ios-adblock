@@ -1,5 +1,5 @@
 #!name=去广告 · 纯规则版
-#!desc=只做域名层拦截，无 MITM、无需证书、不碰 App 数据。共 2326 条规则。
+#!desc=只做域名层拦截，无 MITM、无需证书、不碰 App 数据。共 2327 条规则。
 #!author=seagull
 #!category=Adblock
 
@@ -1955,6 +1955,7 @@ DOMAIN-SUFFIX,stats.axgv.dev,REJECT
 DOMAIN-SUFFIX,stats.baarp.site,REJECT
 DOMAIN-SUFFIX,stats.badcode.be,REJECT
 DOMAIN-SUFFIX,stats.becu.org,REJECT
+DOMAIN-SUFFIX,stats.bingr.one,REJECT
 DOMAIN-SUFFIX,stats.bizweb.vn,REJECT
 DOMAIN-SUFFIX,stats.blogg.se,REJECT
 DOMAIN-SUFFIX,stats.blogger.com,REJECT
