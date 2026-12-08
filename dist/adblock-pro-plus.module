@@ -1,5 +1,5 @@
 #!name=去广告 · 完整版 + 外链域名集
-#!desc=完整版 + DOMAIN-SET 外链，规则随小火箭「自动更新」刷新，无需重导模块。已内置 15 条护栏（推送/登录/证书域放行），避免外链误伤。规则 2327 条 + 外链 1 个 / MITM 18 域。
+#!desc=完整版 + DOMAIN-SET 外链，规则随小火箭「自动更新」刷新，无需重导模块。已内置 15 条护栏（推送/登录/证书域放行），避免外链误伤。规则 2328 条 + 外链 1 个 / MITM 18 域。
 #!author=seagull
 #!category=Adblock
 
@@ -1816,6 +1816,7 @@ DOMAIN-SUFFIX,promos.bwin.it,REJECT
 DOMAIN-SUFFIX,promos.fling.com,REJECT
 DOMAIN-SUFFIX,pubmatic.com,REJECT
 DOMAIN-SUFFIX,rdelivery.qq.com,REJECT
+DOMAIN-SUFFIX,rtb.adgebra.co,REJECT
 DOMAIN-SUFFIX,rtb.appbid.com,REJECT
 DOMAIN-SUFFIX,rtb.com.ru,REJECT
 DOMAIN-SUFFIX,rtb.dynotech.io,REJECT
