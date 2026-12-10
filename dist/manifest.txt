@@ -4,7 +4,7 @@
   "auto_lists": [
     "auto.list"
   ],
-  "rules": 2328,
+  "rules": 2333,
   "guard_rules": 15,
   "guard_conflicts": [],
   "pruned_subdomains": 11,
@@ -29,10 +29,10 @@
     "https://anti-ad.net/domains.txt"
   ],
   "sizes": {
-    "adblock-lite.module": 86528,
-    "adblock-pro.module": 88449,
-    "adblock-pro-plus.module": 89172,
-    "adblock.list": 70120,
+    "adblock-lite.module": 86719,
+    "adblock-pro.module": 88640,
+    "adblock-pro-plus.module": 89363,
+    "adblock.list": 70276,
     "adclean.js": 7982,
     "splash.js": 7857
   }

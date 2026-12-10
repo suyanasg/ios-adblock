@@ -1,5 +1,5 @@
 # adblock.list — Shadowrocket / Surge RULE-SET
-# 条数: 2328
+# 条数: 2333
 DOMAIN-SUFFIX,360yield.com
 DOMAIN-SUFFIX,a-ads.com
 DOMAIN-SUFFIX,aa-metrics.beauty.hotpepper.jp
@@ -69,6 +69,7 @@ DOMAIN-SUFFIX,ad.api.moji.com
 DOMAIN-SUFFIX,ad.api.youshiad.cn
 DOMAIN-SUFFIX,ad.api.yyapi.net
 DOMAIN-SUFFIX,ad.applead.co.kr
+DOMAIN-SUFFIX,ad.asap-asp.net
 DOMAIN-SUFFIX,ad.aspm.jp
 DOMAIN-SUFFIX,ad.atown.jp
 DOMAIN-SUFFIX,ad.aucfan.com
@@ -96,6 +97,7 @@ DOMAIN-SUFFIX,ad.brainbuzz.com
 DOMAIN-SUFFIX,ad.buzzvil.com
 DOMAIN-SUFFIX,ad.bwton.com
 DOMAIN-SUFFIX,ad.byfuh.com
+DOMAIN-SUFFIX,ad.cafebazaar.ir
 DOMAIN-SUFFIX,ad.caiyunapp.com
 DOMAIN-SUFFIX,ad.candybar.co.kr
 DOMAIN-SUFFIX,ad.cashdoc.io
@@ -610,6 +612,7 @@ DOMAIN-SUFFIX,ads.appchair.com
 DOMAIN-SUFFIX,ads.appota.com
 DOMAIN-SUFFIX,ads.appsgeyser.com
 DOMAIN-SUFFIX,ads.as4x.tmcs.ticketmaster.com
+DOMAIN-SUFFIX,ads.asap-asp.net
 DOMAIN-SUFFIX,ads.atura.jp
 DOMAIN-SUFFIX,ads.autotrader.com
 DOMAIN-SUFFIX,ads.avad.net
@@ -782,6 +785,7 @@ DOMAIN-SUFFIX,ads.emol.com
 DOMAIN-SUFFIX,ads.empowher.com
 DOMAIN-SUFFIX,ads.emqus.com
 DOMAIN-SUFFIX,ads.enrt.eu
+DOMAIN-SUFFIX,ads.epatra.com
 DOMAIN-SUFFIX,ads.epi.es
 DOMAIN-SUFFIX,ads.epi.sk
 DOMAIN-SUFFIX,ads.epltalk.com
@@ -1795,6 +1799,7 @@ DOMAIN-SUFFIX,promos.bwin.it
 DOMAIN-SUFFIX,promos.fling.com
 DOMAIN-SUFFIX,pubmatic.com
 DOMAIN-SUFFIX,rdelivery.qq.com
+DOMAIN-SUFFIX,rsc-ads.vidaahub.com
 DOMAIN-SUFFIX,rtb.adgebra.co
 DOMAIN-SUFFIX,rtb.appbid.com
 DOMAIN-SUFFIX,rtb.com.ru

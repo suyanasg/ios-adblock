@@ -1,5 +1,5 @@
 #!name=去广告 · 纯规则版
-#!desc=只做域名层拦截，无 MITM、无需证书、不碰 App 数据。共 2328 条规则。
+#!desc=只做域名层拦截，无 MITM、无需证书、不碰 App 数据。共 2333 条规则。
 #!author=seagull
 #!category=Adblock
 
@@ -73,6 +73,7 @@ DOMAIN-SUFFIX,ad.api.moji.com,REJECT
 DOMAIN-SUFFIX,ad.api.youshiad.cn,REJECT
 DOMAIN-SUFFIX,ad.api.yyapi.net,REJECT
 DOMAIN-SUFFIX,ad.applead.co.kr,REJECT
+DOMAIN-SUFFIX,ad.asap-asp.net,REJECT
 DOMAIN-SUFFIX,ad.aspm.jp,REJECT
 DOMAIN-SUFFIX,ad.atown.jp,REJECT
 DOMAIN-SUFFIX,ad.aucfan.com,REJECT
@@ -100,6 +101,7 @@ DOMAIN-SUFFIX,ad.brainbuzz.com,REJECT
 DOMAIN-SUFFIX,ad.buzzvil.com,REJECT
 DOMAIN-SUFFIX,ad.bwton.com,REJECT
 DOMAIN-SUFFIX,ad.byfuh.com,REJECT
+DOMAIN-SUFFIX,ad.cafebazaar.ir,REJECT
 DOMAIN-SUFFIX,ad.caiyunapp.com,REJECT
 DOMAIN-SUFFIX,ad.candybar.co.kr,REJECT
 DOMAIN-SUFFIX,ad.cashdoc.io,REJECT
@@ -614,6 +616,7 @@ DOMAIN-SUFFIX,ads.appchair.com,REJECT
 DOMAIN-SUFFIX,ads.appota.com,REJECT
 DOMAIN-SUFFIX,ads.appsgeyser.com,REJECT
 DOMAIN-SUFFIX,ads.as4x.tmcs.ticketmaster.com,REJECT
+DOMAIN-SUFFIX,ads.asap-asp.net,REJECT
 DOMAIN-SUFFIX,ads.atura.jp,REJECT
 DOMAIN-SUFFIX,ads.autotrader.com,REJECT
 DOMAIN-SUFFIX,ads.avad.net,REJECT
@@ -786,6 +789,7 @@ DOMAIN-SUFFIX,ads.emol.com,REJECT
 DOMAIN-SUFFIX,ads.empowher.com,REJECT
 DOMAIN-SUFFIX,ads.emqus.com,REJECT
 DOMAIN-SUFFIX,ads.enrt.eu,REJECT
+DOMAIN-SUFFIX,ads.epatra.com,REJECT
 DOMAIN-SUFFIX,ads.epi.es,REJECT
 DOMAIN-SUFFIX,ads.epi.sk,REJECT
 DOMAIN-SUFFIX,ads.epltalk.com,REJECT
@@ -1799,6 +1803,7 @@ DOMAIN-SUFFIX,promos.bwin.it,REJECT
 DOMAIN-SUFFIX,promos.fling.com,REJECT
 DOMAIN-SUFFIX,pubmatic.com,REJECT
 DOMAIN-SUFFIX,rdelivery.qq.com,REJECT
+DOMAIN-SUFFIX,rsc-ads.vidaahub.com,REJECT
 DOMAIN-SUFFIX,rtb.adgebra.co,REJECT
 DOMAIN-SUFFIX,rtb.appbid.com,REJECT
 DOMAIN-SUFFIX,rtb.com.ru,REJECT
