@@ -1,5 +1,5 @@
 # adblock.list — Shadowrocket / Surge RULE-SET
-# 条数: 2333
+# 条数: 2340
 DOMAIN-SUFFIX,360yield.com
 DOMAIN-SUFFIX,a-ads.com
 DOMAIN-SUFFIX,aa-metrics.beauty.hotpepper.jp
@@ -523,6 +523,7 @@ DOMAIN-SUFFIX,admarket.cz
 DOMAIN-SUFFIX,admaster.cc
 DOMAIN-SUFFIX,admaster.com.cn
 DOMAIN-SUFFIX,admaster.de
+DOMAIN-SUFFIX,admaster.net
 DOMAIN-SUFFIX,admob.biz
 DOMAIN-SUFFIX,admob.co.kr
 DOMAIN-SUFFIX,admob.co.nz
@@ -673,6 +674,7 @@ DOMAIN-SUFFIX,ads.canalblog.com
 DOMAIN-SUFFIX,ads.canoe-inc.com
 DOMAIN-SUFFIX,ads.canoe.ca
 DOMAIN-SUFFIX,ads.carmudi.vn
+DOMAIN-SUFFIX,ads.carocean.co.uk
 DOMAIN-SUFFIX,ads.casino.com
 DOMAIN-SUFFIX,ads.casinocity.com
 DOMAIN-SUFFIX,ads.catmedia.cat
@@ -1217,6 +1219,7 @@ DOMAIN-SUFFIX,ads.vporn.com
 DOMAIN-SUFFIX,ads.vtc.vn
 DOMAIN-SUFFIX,ads.wafour.com
 DOMAIN-SUFFIX,ads.walkiberia.com
+DOMAIN-SUFFIX,ads.warnerbros.com
 DOMAIN-SUFFIX,ads.watchmygf.net
 DOMAIN-SUFFIX,ads.watson.ch
 DOMAIN-SUFFIX,ads.weather.ca
@@ -1633,6 +1636,7 @@ DOMAIN-SUFFIX,dig.zjurl.cn
 DOMAIN-SUFFIX,dmp.citynews.ovh
 DOMAIN-SUFFIX,dmp.eland-tech.com
 DOMAIN-SUFFIX,dmp.mall.tv
+DOMAIN-SUFFIX,dmp.sina.cn
 DOMAIN-SUFFIX,doubleclick.com
 DOMAIN-SUFFIX,doubleclick.ctfile.com
 DOMAIN-SUFFIX,doubleclick.de
@@ -1761,7 +1765,6 @@ DOMAIN-SUFFIX,mouseflow.com
 DOMAIN-SUFFIX,mta.qq.com
 DOMAIN-SUFFIX,mvm.360.cn
 DOMAIN-SUFFIX,newrelic.com
-DOMAIN-SUFFIX,ng3.ads.warnerbros.com
 DOMAIN-SUFFIX,omtrdc.net
 DOMAIN-SUFFIX,openx.angelsgroup.org.uk
 DOMAIN-SUFFIX,openx.com
@@ -1796,9 +1799,11 @@ DOMAIN-SUFFIX,promo.ulust.com
 DOMAIN-SUFFIX,promo.vador.com
 DOMAIN-SUFFIX,promo.yahoo.com
 DOMAIN-SUFFIX,promos.bwin.it
+DOMAIN-SUFFIX,promos.co.in
 DOMAIN-SUFFIX,promos.fling.com
 DOMAIN-SUFFIX,pubmatic.com
 DOMAIN-SUFFIX,rdelivery.qq.com
+DOMAIN-SUFFIX,rpt-ads.vidaahub.com
 DOMAIN-SUFFIX,rsc-ads.vidaahub.com
 DOMAIN-SUFFIX,rtb.adgebra.co
 DOMAIN-SUFFIX,rtb.appbid.com
@@ -1854,6 +1859,7 @@ DOMAIN-SUFFIX,ssp.wp.pl
 DOMAIN-SUFFIX,ssp.xiaomi.com
 DOMAIN-SUFFIX,ssp.zryydi.com
 DOMAIN-SUFFIX,startapp.com
+DOMAIN-SUFFIX,stat-track.com
 DOMAIN-SUFFIX,stat.acca.it
 DOMAIN-SUFFIX,stat.adfinity.pro
 DOMAIN-SUFFIX,stat.adlabs.ru
@@ -2324,6 +2330,7 @@ DOMAIN-SUFFIX,umengcloud.com
 DOMAIN-SUFFIX,umengcloud.net
 DOMAIN-SUFFIX,union.baidu.com
 DOMAIN-SUFFIX,unityads.unity3d.com
+DOMAIN-SUFFIX,unityads.unitychina.cn
 DOMAIN-SUFFIX,vungle.akadns.net
 DOMAIN-SUFFIX,vungle.cn
 DOMAIN-SUFFIX,vungle.com

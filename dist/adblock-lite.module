@@ -1,5 +1,5 @@
 #!name=去广告 · 纯规则版
-#!desc=只做域名层拦截，无 MITM、无需证书、不碰 App 数据。共 2333 条规则。
+#!desc=只做域名层拦截，无 MITM、无需证书、不碰 App 数据。共 2340 条规则。
 #!author=seagull
 #!category=Adblock
 
@@ -527,6 +527,7 @@ DOMAIN-SUFFIX,admarket.cz,REJECT
 DOMAIN-SUFFIX,admaster.cc,REJECT
 DOMAIN-SUFFIX,admaster.com.cn,REJECT
 DOMAIN-SUFFIX,admaster.de,REJECT
+DOMAIN-SUFFIX,admaster.net,REJECT
 DOMAIN-SUFFIX,admob.biz,REJECT
 DOMAIN-SUFFIX,admob.co.kr,REJECT
 DOMAIN-SUFFIX,admob.co.nz,REJECT
@@ -677,6 +678,7 @@ DOMAIN-SUFFIX,ads.canalblog.com,REJECT
 DOMAIN-SUFFIX,ads.canoe-inc.com,REJECT
 DOMAIN-SUFFIX,ads.canoe.ca,REJECT
 DOMAIN-SUFFIX,ads.carmudi.vn,REJECT
+DOMAIN-SUFFIX,ads.carocean.co.uk,REJECT
 DOMAIN-SUFFIX,ads.casino.com,REJECT
 DOMAIN-SUFFIX,ads.casinocity.com,REJECT
 DOMAIN-SUFFIX,ads.catmedia.cat,REJECT
@@ -1221,6 +1223,7 @@ DOMAIN-SUFFIX,ads.vporn.com,REJECT
 DOMAIN-SUFFIX,ads.vtc.vn,REJECT
 DOMAIN-SUFFIX,ads.wafour.com,REJECT
 DOMAIN-SUFFIX,ads.walkiberia.com,REJECT
+DOMAIN-SUFFIX,ads.warnerbros.com,REJECT
 DOMAIN-SUFFIX,ads.watchmygf.net,REJECT
 DOMAIN-SUFFIX,ads.watson.ch,REJECT
 DOMAIN-SUFFIX,ads.weather.ca,REJECT
@@ -1637,6 +1640,7 @@ DOMAIN-SUFFIX,dig.zjurl.cn,REJECT
 DOMAIN-SUFFIX,dmp.citynews.ovh,REJECT
 DOMAIN-SUFFIX,dmp.eland-tech.com,REJECT
 DOMAIN-SUFFIX,dmp.mall.tv,REJECT
+DOMAIN-SUFFIX,dmp.sina.cn,REJECT
 DOMAIN-SUFFIX,doubleclick.com,REJECT
 DOMAIN-SUFFIX,doubleclick.ctfile.com,REJECT
 DOMAIN-SUFFIX,doubleclick.de,REJECT
@@ -1765,7 +1769,6 @@ DOMAIN-SUFFIX,mouseflow.com,REJECT
 DOMAIN-SUFFIX,mta.qq.com,REJECT
 DOMAIN-SUFFIX,mvm.360.cn,REJECT
 DOMAIN-SUFFIX,newrelic.com,REJECT
-DOMAIN-SUFFIX,ng3.ads.warnerbros.com,REJECT
 DOMAIN-SUFFIX,omtrdc.net,REJECT
 DOMAIN-SUFFIX,openx.angelsgroup.org.uk,REJECT
 DOMAIN-SUFFIX,openx.com,REJECT
@@ -1800,9 +1803,11 @@ DOMAIN-SUFFIX,promo.ulust.com,REJECT
 DOMAIN-SUFFIX,promo.vador.com,REJECT
 DOMAIN-SUFFIX,promo.yahoo.com,REJECT
 DOMAIN-SUFFIX,promos.bwin.it,REJECT
+DOMAIN-SUFFIX,promos.co.in,REJECT
 DOMAIN-SUFFIX,promos.fling.com,REJECT
 DOMAIN-SUFFIX,pubmatic.com,REJECT
 DOMAIN-SUFFIX,rdelivery.qq.com,REJECT
+DOMAIN-SUFFIX,rpt-ads.vidaahub.com,REJECT
 DOMAIN-SUFFIX,rsc-ads.vidaahub.com,REJECT
 DOMAIN-SUFFIX,rtb.adgebra.co,REJECT
 DOMAIN-SUFFIX,rtb.appbid.com,REJECT
@@ -1858,6 +1863,7 @@ DOMAIN-SUFFIX,ssp.wp.pl,REJECT
 DOMAIN-SUFFIX,ssp.xiaomi.com,REJECT
 DOMAIN-SUFFIX,ssp.zryydi.com,REJECT
 DOMAIN-SUFFIX,startapp.com,REJECT
+DOMAIN-SUFFIX,stat-track.com,REJECT
 DOMAIN-SUFFIX,stat.acca.it,REJECT
 DOMAIN-SUFFIX,stat.adfinity.pro,REJECT
 DOMAIN-SUFFIX,stat.adlabs.ru,REJECT
@@ -2328,6 +2334,7 @@ DOMAIN-SUFFIX,umengcloud.com,REJECT
 DOMAIN-SUFFIX,umengcloud.net,REJECT
 DOMAIN-SUFFIX,union.baidu.com,REJECT
 DOMAIN-SUFFIX,unityads.unity3d.com,REJECT
+DOMAIN-SUFFIX,unityads.unitychina.cn,REJECT
 DOMAIN-SUFFIX,vungle.akadns.net,REJECT
 DOMAIN-SUFFIX,vungle.cn,REJECT
 DOMAIN-SUFFIX,vungle.com,REJECT
