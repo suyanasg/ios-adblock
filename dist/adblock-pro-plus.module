@@ -1,5 +1,5 @@
 #!name=去广告 · 完整版 + 外链域名集
-#!desc=完整版 + DOMAIN-SET 外链，规则随小火箭「自动更新」刷新，无需重导模块。已内置 15 条护栏（推送/登录/证书域放行），避免外链误伤。规则 2340 条 + 外链 1 个 / MITM 18 域。
+#!desc=完整版 + DOMAIN-SET 外链，规则随小火箭「自动更新」刷新，无需重导模块。已内置 15 条护栏（推送/登录/证书域放行），避免外链误伤。规则 2341 条 + 外链 1 个 / MITM 18 域。
 #!author=seagull
 #!category=Adblock
 
@@ -2000,6 +2000,7 @@ DOMAIN-SUFFIX,stats.clicseo.com,REJECT
 DOMAIN-SUFFIX,stats.cliqz.com,REJECT
 DOMAIN-SUFFIX,stats.codeur.com,REJECT
 DOMAIN-SUFFIX,stats.cratco.ru,REJECT
+DOMAIN-SUFFIX,stats.crustat.com,REJECT
 DOMAIN-SUFFIX,stats.curd.io,REJECT
 DOMAIN-SUFFIX,stats.curds.io,REJECT
 DOMAIN-SUFFIX,stats.cyknij.com,REJECT

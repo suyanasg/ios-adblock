@@ -1,5 +1,5 @@
 #!name=去广告 · 完整版
-#!desc=规则拦截 + 开屏接口 reject + JSON 广告清洗。需开启 HTTPS 解密并安装证书。规则 2340 条 / MITM 18 域。
+#!desc=规则拦截 + 开屏接口 reject + JSON 广告清洗。需开启 HTTPS 解密并安装证书。规则 2341 条 / MITM 18 域。
 #!author=seagull
 #!category=Adblock
 
@@ -1983,6 +1983,7 @@ DOMAIN-SUFFIX,stats.clicseo.com,REJECT
 DOMAIN-SUFFIX,stats.cliqz.com,REJECT
 DOMAIN-SUFFIX,stats.codeur.com,REJECT
 DOMAIN-SUFFIX,stats.cratco.ru,REJECT
+DOMAIN-SUFFIX,stats.crustat.com,REJECT
 DOMAIN-SUFFIX,stats.curd.io,REJECT
 DOMAIN-SUFFIX,stats.curds.io,REJECT
 DOMAIN-SUFFIX,stats.cyknij.com,REJECT
