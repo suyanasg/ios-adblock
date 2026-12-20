@@ -1,5 +1,5 @@
 #!name=去广告 · 完整版 + 外链域名集
-#!desc=完整版 + DOMAIN-SET 外链，规则随小火箭「自动更新」刷新，无需重导模块。已内置 15 条护栏（推送/登录/证书域放行），避免外链误伤。规则 2514 条 + 外链 1 个 / MITM 18 域。
+#!desc=完整版 + DOMAIN-SET 外链，规则随小火箭「自动更新」刷新，无需重导模块。已内置 15 条护栏（推送/登录/证书域放行），避免外链误伤。规则 2518 条 + 外链 1 个 / MITM 18 域。
 #!author=seagull
 #!category=Adblock
 
@@ -249,6 +249,7 @@ DOMAIN-SUFFIX,ad.intools.dev,REJECT
 DOMAIN-SUFFIX,ad.intoscana.it,REJECT
 DOMAIN-SUFFIX,ad.investmap.pl,REJECT
 DOMAIN-SUFFIX,ad.investor.bg,REJECT
+DOMAIN-SUFFIX,ad.ipadview.com,REJECT
 DOMAIN-SUFFIX,ad.iplayer.org,REJECT
 DOMAIN-SUFFIX,ad.ipolska.pl,REJECT
 DOMAIN-SUFFIX,ad.ir.ru,REJECT
@@ -1280,6 +1281,7 @@ DOMAIN-SUFFIX,ads.youtube.com,REJECT
 DOMAIN-SUFFIX,ads.zalo.me,REJECT
 DOMAIN-SUFFIX,ads.zaloapp.com,REJECT
 DOMAIN-SUFFIX,ads.zamunda.net,REJECT
+DOMAIN-SUFFIX,ads.zascdn.me,REJECT
 DOMAIN-SUFFIX,ads.zdn.vn,REJECT
 DOMAIN-SUFFIX,ads.zhinengxiyifang.cn,REJECT
 DOMAIN-SUFFIX,ads.zilesinopti.ro,REJECT
@@ -1408,6 +1410,7 @@ DOMAIN-SUFFIX,adx.adwangmai.com,REJECT
 DOMAIN-SUFFIX,adx.autohome.com.cn,REJECT
 DOMAIN-SUFFIX,adx.baolongan.vn,REJECT
 DOMAIN-SUFFIX,adx.chinmedia.vn,REJECT
+DOMAIN-SUFFIX,adx.doumpaq.com,REJECT
 DOMAIN-SUFFIX,adx.ephoto.sk,REJECT
 DOMAIN-SUFFIX,adx.fotoaparat.cz,REJECT
 DOMAIN-SUFFIX,adx.fulcrum.com.fj,REJECT
@@ -2101,6 +2104,7 @@ DOMAIN-SUFFIX,stats.giangre.co,REJECT
 DOMAIN-SUFFIX,stats.gifs.com,REJECT
 DOMAIN-SUFFIX,stats.giulapi.dev,REJECT
 DOMAIN-SUFFIX,stats.gjejven.com,REJECT
+DOMAIN-SUFFIX,stats.gomasio.org,REJECT
 DOMAIN-SUFFIX,stats.grafana.org,REJECT
 DOMAIN-SUFFIX,stats.graitec.net,REJECT
 DOMAIN-SUFFIX,stats.habr.com,REJECT
