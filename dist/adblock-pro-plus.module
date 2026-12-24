@@ -1,5 +1,5 @@
 #!name=去广告 · 完整版 + 外链域名集
-#!desc=完整版 + DOMAIN-SET 外链，规则随小火箭「自动更新」刷新，无需重导模块。已内置 15 条护栏（推送/登录/证书域放行），避免外链误伤。规则 2519 条 + 外链 1 个 / MITM 18 域。
+#!desc=完整版 + DOMAIN-SET 外链，规则随小火箭「自动更新」刷新，无需重导模块。已内置 15 条护栏（推送/登录/证书域放行），避免外链误伤。规则 2521 条 + 外链 1 个 / MITM 18 域。
 #!author=seagull
 #!category=Adblock
 
@@ -2113,6 +2113,7 @@ DOMAIN-SUFFIX,stats.hacia.net,REJECT
 DOMAIN-SUFFIX,stats.halolabs.gg,REJECT
 DOMAIN-SUFFIX,stats.hara.vn,REJECT
 DOMAIN-SUFFIX,stats.hci.sh,REJECT
+DOMAIN-SUFFIX,stats.hearthis.at,REJECT
 DOMAIN-SUFFIX,stats.heij-it.nl,REJECT
 DOMAIN-SUFFIX,stats.hellozo.my,REJECT
 DOMAIN-SUFFIX,stats.hexamap.fr,REJECT
@@ -2120,6 +2121,7 @@ DOMAIN-SUFFIX,stats.himtec.es,REJECT
 DOMAIN-SUFFIX,stats.hodera.fr,REJECT
 DOMAIN-SUFFIX,stats.hot.com,REJECT
 DOMAIN-SUFFIX,stats.how.wtf,REJECT
+DOMAIN-SUFFIX,stats.hskbase.com,REJECT
 DOMAIN-SUFFIX,stats.hstatic.net,REJECT
 DOMAIN-SUFFIX,stats.huuuge.net,REJECT
 DOMAIN-SUFFIX,stats.hyperinzerce.cz,REJECT

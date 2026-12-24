@@ -1,5 +1,5 @@
 #!name=去广告 · 纯规则版
-#!desc=只做域名层拦截，无 MITM、无需证书、不碰 App 数据。共 2519 条规则。
+#!desc=只做域名层拦截，无 MITM、无需证书、不碰 App 数据。共 2521 条规则。
 #!author=seagull
 #!category=Adblock
 
@@ -2096,6 +2096,7 @@ DOMAIN-SUFFIX,stats.hacia.net,REJECT
 DOMAIN-SUFFIX,stats.halolabs.gg,REJECT
 DOMAIN-SUFFIX,stats.hara.vn,REJECT
 DOMAIN-SUFFIX,stats.hci.sh,REJECT
+DOMAIN-SUFFIX,stats.hearthis.at,REJECT
 DOMAIN-SUFFIX,stats.heij-it.nl,REJECT
 DOMAIN-SUFFIX,stats.hellozo.my,REJECT
 DOMAIN-SUFFIX,stats.hexamap.fr,REJECT
@@ -2103,6 +2104,7 @@ DOMAIN-SUFFIX,stats.himtec.es,REJECT
 DOMAIN-SUFFIX,stats.hodera.fr,REJECT
 DOMAIN-SUFFIX,stats.hot.com,REJECT
 DOMAIN-SUFFIX,stats.how.wtf,REJECT
+DOMAIN-SUFFIX,stats.hskbase.com,REJECT
 DOMAIN-SUFFIX,stats.hstatic.net,REJECT
 DOMAIN-SUFFIX,stats.huuuge.net,REJECT
 DOMAIN-SUFFIX,stats.hyperinzerce.cz,REJECT
