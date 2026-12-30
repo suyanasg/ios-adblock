@@ -1,5 +1,5 @@
 #!name=去广告 · 纯规则版
-#!desc=只做域名层拦截，无 MITM、无需证书、不碰 App 数据。共 2522 条规则。
+#!desc=只做域名层拦截，无 MITM、无需证书、不碰 App 数据。共 2523 条规则。
 #!author=seagull
 #!category=Adblock
 
@@ -1396,6 +1396,7 @@ DOMAIN-SUFFIX,adx.chinmedia.vn,REJECT
 DOMAIN-SUFFIX,adx.doumpaq.com,REJECT
 DOMAIN-SUFFIX,adx.ephoto.sk,REJECT
 DOMAIN-SUFFIX,adx.fotoaparat.cz,REJECT
+DOMAIN-SUFFIX,adx.frumdle.com,REJECT
 DOMAIN-SUFFIX,adx.fulcrum.com.fj,REJECT
 DOMAIN-SUFFIX,adx.gayboy.at,REJECT
 DOMAIN-SUFFIX,adx.hupu.com,REJECT
