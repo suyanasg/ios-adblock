@@ -1,5 +1,5 @@
 #!name=去广告 · 完整版 + 外链域名集
-#!desc=完整版 + DOMAIN-SET 外链，规则随小火箭「自动更新」刷新，无需重导模块。已内置 15 条护栏（推送/登录/证书域放行），避免外链误伤。规则 2523 条 + 外链 1 个 / MITM 18 域。
+#!desc=完整版 + DOMAIN-SET 外链，规则随小火箭「自动更新」刷新，无需重导模块。已内置 15 条护栏（推送/登录/证书域放行），避免外链误伤。规则 2524 条 + 外链 1 个 / MITM 18 域。
 #!author=seagull
 #!category=Adblock
 
@@ -1777,6 +1777,7 @@ DOMAIN-SUFFIX,metrics.ncl.ac.uk,REJECT
 DOMAIN-SUFFIX,metrics.npr.org,REJECT
 DOMAIN-SUFFIX,metrics.oclc.org,REJECT
 DOMAIN-SUFFIX,metrics.plaid.com,REJECT
+DOMAIN-SUFFIX,metrics.rbg.gg,REJECT
 DOMAIN-SUFFIX,metrics.readme.io,REJECT
 DOMAIN-SUFFIX,metrics.sun.com,REJECT
 DOMAIN-SUFFIX,metrics.syf.com,REJECT

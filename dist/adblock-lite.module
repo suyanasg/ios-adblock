@@ -1,5 +1,5 @@
 #!name=去广告 · 纯规则版
-#!desc=只做域名层拦截，无 MITM、无需证书、不碰 App 数据。共 2523 条规则。
+#!desc=只做域名层拦截，无 MITM、无需证书、不碰 App 数据。共 2524 条规则。
 #!author=seagull
 #!category=Adblock
 
@@ -1760,6 +1760,7 @@ DOMAIN-SUFFIX,metrics.ncl.ac.uk,REJECT
 DOMAIN-SUFFIX,metrics.npr.org,REJECT
 DOMAIN-SUFFIX,metrics.oclc.org,REJECT
 DOMAIN-SUFFIX,metrics.plaid.com,REJECT
+DOMAIN-SUFFIX,metrics.rbg.gg,REJECT
 DOMAIN-SUFFIX,metrics.readme.io,REJECT
 DOMAIN-SUFFIX,metrics.sun.com,REJECT
 DOMAIN-SUFFIX,metrics.syf.com,REJECT
