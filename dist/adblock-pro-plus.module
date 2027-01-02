@@ -1,5 +1,5 @@
 #!name=去广告 · 完整版 + 外链域名集
-#!desc=完整版 + DOMAIN-SET 外链，规则随小火箭「自动更新」刷新，无需重导模块。已内置 15 条护栏（推送/登录/证书域放行），避免外链误伤。规则 2524 条 + 外链 1 个 / MITM 18 域。
+#!desc=完整版 + DOMAIN-SET 外链，规则随小火箭「自动更新」刷新，无需重导模块。已内置 15 条护栏（推送/登录/证书域放行），避免外链误伤。规则 2527 条 + 外链 1 个 / MITM 18 域。
 #!author=seagull
 #!category=Adblock
 
@@ -2133,9 +2133,12 @@ DOMAIN-SUFFIX,stats.icdsoft.com,REJECT
 DOMAIN-SUFFIX,stats.identty.si,REJECT
 DOMAIN-SUFFIX,stats.ign.com,REJECT
 DOMAIN-SUFFIX,stats.igor.diy,REJECT
+DOMAIN-SUFFIX,stats.ikonelo.com,REJECT
+DOMAIN-SUFFIX,stats.ilpuzzle.it,REJECT
 DOMAIN-SUFFIX,stats.imhsh.com,REJECT
 DOMAIN-SUFFIX,stats.imujn.com,REJECT
 DOMAIN-SUFFIX,stats.in.th,REJECT
+DOMAIN-SUFFIX,stats.indeliai.eu,REJECT
 DOMAIN-SUFFIX,stats.index.hr,REJECT
 DOMAIN-SUFFIX,stats.inkili.com,REJECT
 DOMAIN-SUFFIX,stats.ipmgroup.be,REJECT

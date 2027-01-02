@@ -1,5 +1,5 @@
 #!name=去广告 · 纯规则版
-#!desc=只做域名层拦截，无 MITM、无需证书、不碰 App 数据。共 2524 条规则。
+#!desc=只做域名层拦截，无 MITM、无需证书、不碰 App 数据。共 2527 条规则。
 #!author=seagull
 #!category=Adblock
 
@@ -2116,9 +2116,12 @@ DOMAIN-SUFFIX,stats.icdsoft.com,REJECT
 DOMAIN-SUFFIX,stats.identty.si,REJECT
 DOMAIN-SUFFIX,stats.ign.com,REJECT
 DOMAIN-SUFFIX,stats.igor.diy,REJECT
+DOMAIN-SUFFIX,stats.ikonelo.com,REJECT
+DOMAIN-SUFFIX,stats.ilpuzzle.it,REJECT
 DOMAIN-SUFFIX,stats.imhsh.com,REJECT
 DOMAIN-SUFFIX,stats.imujn.com,REJECT
 DOMAIN-SUFFIX,stats.in.th,REJECT
+DOMAIN-SUFFIX,stats.indeliai.eu,REJECT
 DOMAIN-SUFFIX,stats.index.hr,REJECT
 DOMAIN-SUFFIX,stats.inkili.com,REJECT
 DOMAIN-SUFFIX,stats.ipmgroup.be,REJECT
